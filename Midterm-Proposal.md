@@ -11,5 +11,5 @@
   * 三軸加速度計
   * Camera(用於判斷是否有東西掉落，並於期末時可用於地震後，判斷逃生路徑)
   * Boe-Bot Robot(於期末時用於逃生)
-### Schematic or flow diagram
-  ![](http://imgur.com/BQbmmTm)
+#### Schematic or flow diagram
+  利用板子當作server蒐集sensor資料並讓Client連上電腦上觀察。
