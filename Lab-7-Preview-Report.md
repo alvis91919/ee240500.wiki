@@ -26,3 +26,5 @@ tftp 傳過去虛擬的位置來進行debug。之後重複上面的步驟即可�
   第三個debug 的方法則是使用板子來使用gdb，害第二個debug 的原理相似，
 透過板子傳出一個listen 的訊號，來讓電腦直接進行連接，然後重複先前的debug
 的步驟即可開始debug。
+* Questions about the topic or our lab
+  NO。
