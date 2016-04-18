@@ -13,6 +13,7 @@
   
   這次的實驗主要是要讓我們學會各種debug 的方式。一開始我們先在linux
 的環境下進行debug。進入(gdb)的頁面後即可進行debug，主要的流程如下:
+
 1. 把code print 出來
 2. 設定breakpoint
 3. 執行程式把要看的東西用指令”p”印出
