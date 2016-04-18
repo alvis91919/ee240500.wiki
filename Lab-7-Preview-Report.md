@@ -10,15 +10,18 @@
 
   Source code debugger也是debugger的一種，可以顯示出錯誤所在位置的原始碼，並使其於整合開發環境裡也能看見。
 * Related parts of our lab
+  
   這次的實驗主要是要讓我們學會各種debug 的方式。一開始我們先在linux
 的環境下進行debug。進入(gdb)的頁面後即可進行debug，主要的流程如下:
-1. 把code print 出來
+1.  把code print 出來
 2. 設定breakpoint
 3. 執行程式把要看的東西用指令”p”印出
-4. 重複執行5 次看程式有沒有出現問題(repeat)，Step the code
-till fflush(stdout)離開gdb
-接下來的debug 的是在QEMU 下進行的我們必須cross-compile 後把檔案從
+4. 重複執行5次看程式有沒有出現問題(repeat)，Step the code
+till fflush(stdout)離開gdb
+
+  接下來的debug是在QEMU下進行的我們必須cross-compile 後把檔案從
 tftp 傳過去虛擬的位置來進行debug。之後重複上面的步驟即可進行debug。
-第三個debug 的方法則是使用板子來使用gdb，害第二個debug 的原理相似，
+
+  第三個debug 的方法則是使用板子來使用gdb，害第二個debug 的原理相似，
 透過板子傳出一個listen 的訊號，來讓電腦直接進行連接，然後重複先前的debug
 的步驟即可開始debug。
