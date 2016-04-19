@@ -27,4 +27,24 @@ tftp 傳過去虛擬的位置來進行debug。之後重複上面的步驟即可�
 透過板子傳出一個listen 的訊號，來讓電腦直接進行連接，然後重複先前的debug
 的步驟即可開始debug。
 * Questions about the topic or our lab
+
   NO。
+
+### System emulator (e.g., QEMU)
+
+* Introduction
+
+  其軟體稱為模擬軟體，是指主要透過軟體模擬硬體處理器的功能和指令系統的程式使電腦或者其他多媒體平台（掌上電腦，手機）能夠執行其他平台上的軟體。任何操作環境原則上可以模擬任何其他的操作環境，多用於電視遊戲或街機中。
+
+  QEMU是一套由Fabrice Bellard所編寫的模擬處理器的自由軟體，可分為兩種操作模式:
+
+1. User mode模擬模式，亦即是使用者模式。QEMU能啟動那些為不同中央處理器編譯的Linux程式。而Wine及Dosemu是其主要目標。
+2. System mode模擬模式，亦即是系統模式。QEMU能模擬整個電腦系統，包括中央處理器及其他週邊裝置。它使得為系統源代碼進行測試及除錯工作變得容易。其亦能用來在一部主機上虛擬數部不同虛擬電腦。
+
+* Related parts of our lab
+
+  利用QEMU模擬不同環境下的debug。
+
+* Questions about the topic or our lab
+  
+  感覺是個滿有趣的東西，尤其用於娛樂上。
