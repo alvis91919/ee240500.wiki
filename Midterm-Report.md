@@ -1,6 +1,6 @@
 # 地震偵測系統
 
-* Github好像不能附檔案，故直接貼完整程式碼在最下面。
+* 本次主題主要功能為能夠對加速度值做處理。
 
 ## 新增功能
 
@@ -12,3 +12,4 @@
 
 ### 程式碼
 
+https://drive.google.com/file/d/0B6PpXF7wARKsNFJDdjRMMHFlX1k/view?usp=sharing
