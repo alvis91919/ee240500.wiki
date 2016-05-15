@@ -17,6 +17,7 @@
 
 ### Schematic or flow diagram of your system
   把車子放到一個暗室中，並準備兩個電源。
+
 1. 先開一個電源並移動，使得車子可以循著軌跡移動。
 
 2. 再開另一個更強的電源，使得車子決定何者相對於車子之Intensity較高，並循著移動。
